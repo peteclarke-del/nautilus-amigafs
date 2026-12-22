@@ -92,7 +92,7 @@ The first release. It was started from the platform-neutral parts of
 ### Engine
 
 - Vendored amiganut 1.1.1 from Amiga File Forge 1.7.0, commit
-  `d2808429a53cfa2b1cd08077cb475aa0027cc542`, with its DiskMasher decoder.
+  `92dbab0e8ecb9c6e849300f91e087258f0bbcdea`, with its DiskMasher decoder.
 - Local patch: drivers obtain a second view of their medium from the reader
   instead of reopening the image by name.
 - Local patch: the OFS/FFS allocator searches the bitmap instead of stepping

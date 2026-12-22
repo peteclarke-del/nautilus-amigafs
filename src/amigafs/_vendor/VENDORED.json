@@ -31,7 +31,7 @@
     "amiganut/version.py": "abcff90b47fef261d635bea6330d36ce560f9c419706abce98fdf3d0213064a3",
     "dms/__init__.py": "23a5e8a937699200bfe418b13010e6b65cf24e1491a532f7dd391db2fa293477",
     "dms/checksum.py": "adba889fcfd355d53e0ae7d78791ce7de460e99b7915985b05424ef115bb21b6",
-    "dms/dms.py": "ee951a368cfa3902732e3611364a1d9a1b0bb4e0cbe94d3c0726ab3e452a8825",
+    "dms/dms.py": "04bbd669d7c490b5a8a24c3926f67e4cc470d93018cbeb40e7cfa0775b6d813e",
     "dms/dms_codec.py": "7d6b8ff6b29b5f68c9d3553730e0c61cd1d3c364d32ad1414819024586851d68",
     "dms/errors.py": "ca288881c40b7ad2c4b6db666f093d2ff7a315cd486c59228f060afea325f079",
     "patches/0001-amiganut-reader-reopen.patch": "7a6212935fd9545bd3d06f6d18f941091a4cd579d4a468ba8154645ddb45b61d",
@@ -43,6 +43,6 @@
     "0002-amiganut-linear-allocation.patch"
   ],
   "schema": 1,
-  "source_commit": "d2808429a53cfa2b1cd08077cb475aa0027cc542",
+  "source_commit": "92dbab0e8ecb9c6e849300f91e087258f0bbcdea",
   "upstream": "https://github.com/peteclarke-del/AmigaFileForge"
 }
