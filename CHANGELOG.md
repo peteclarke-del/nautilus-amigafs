@@ -5,6 +5,14 @@ All notable changes to Nautilus AmigaFS are recorded here. The project follows
 
 ## Unreleased
 
+## 0.2.3 - 2027-01-01
+
+### Changed
+
+- Record the vendored engine's new upstream commit
+  (`92dbab0e8ecb9c6e849300f91e087258f0bbcdea`) and the hash of its `dms.py`.
+- Build the release SBOM with cyclonedx-bom 9.0.2 in place of 7.3.1.
+
 ## 0.2.2 - 2026-11-06
 
 ### Fixed
